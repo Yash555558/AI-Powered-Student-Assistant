@@ -1,0 +1,17 @@
+{
+  "name": "ai-powered-student-assistant",
+  "version": "1.0.0",
+  "description": "An AI-powered student assistant application using MERN stack and AI integration",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && nodemon server.js",
+    "client": "cd client && npm run dev",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "start": "cd server && npm start",
+    "build": "cd client && npm run build"
+  },
+  "keywords": ["mern", "ai", "student-assistant", "openrouter", "education"],
+  "author": "AI-Powered Student Assistant",
+  "license": "MIT"
+}
